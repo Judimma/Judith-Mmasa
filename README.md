@@ -22,8 +22,6 @@ I explore how data, technology and critical thinking can help organizations unde
 - Agricultural Technology
 - Data-driven Decision Making
 
-
-## 🚀 Selected Projects
 ## 🚀 Selected Projects
 
 - **Digital Financial Transaction Fraud Detection & Risk Intelligence:** Analyzing simulated financial transaction data to identify suspicious patterns, assess fraud exposure and support risk-based investigation priorities.
